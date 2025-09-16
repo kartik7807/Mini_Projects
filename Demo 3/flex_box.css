@@ -1,0 +1,41 @@
+body{
+    text-align: center;
+}
+div{
+    height: 100px;
+    width: 150px;
+    display: inline-block;
+    border: 2px,solid,black;
+    border-radius:20px;
+    
+    
+}
+#container{
+    height: 400px;
+    width: 900px;
+    border-radius:25px;
+    display: flex;
+    /* flex-direction: row-reverse;
+    flex-direction: column-reverse; */
+    justify-content:center;
+    justify-content: space-between; 
+    flex-wrap: wrap;
+     align-items: center; 
+     /* align-content:end;  */
+    
+}
+#box1{
+    background: aqua;
+}
+#box2{
+    background: rgb(236, 94, 94);
+}
+#box3{
+    background: #c3e54a;
+}
+#box4{
+    background: pink;
+}
+#box5{
+    background: rgb(191, 77, 226);
+}

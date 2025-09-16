@@ -1,0 +1,54 @@
+div{
+    height: 300px;
+    width:300px;
+    background-color:pink;
+    border:2px,solid,hotpink;
+    transition-property: all;
+    transition-duration: 2s;
+    transition-timing-function: ease;
+
+
+}
+div:hover{
+    border: 4px,dotted,black;
+    border-radius: 20px;
+    background-color: deepskyblue;
+    transform:rotate(45deg);
+}
+div:active{
+    height: 400px;
+    width:400px;
+    background-color:rgb(231, 228, 55);
+    border:2px,solid,rgb(110, 14, 6);
+    background-image: url(oscar-sutton-yihlaRCCvd4-unsplash.jpg);
+    background-size: cover;
+
+    
+}
+h3{
+    text-align: center;
+    color: brown;
+}
+h3:hover{
+    color: black;
+    text-decoration:dotted;
+}
+h3:active{
+    text-transform: none;
+}
+#test{
+    height: 400px;
+    width: 400px;
+    background-color:aqua;
+    border:2px,solid,blue;
+    transition-property: all;
+    transition: 200px,2s,ease-in,0.5s;
+}
+#test:active{
+    height: 400px;
+    width:400px;
+    background-color:rgb(231, 228, 55);
+    border:2px,solid,rgb(110, 14, 6);
+    background-image: url(oscar-sutton-yihlaRCCvd4-unsplash.jpg);
+    background-size: cover;
+}
